@@ -1,0 +1,36 @@
+{
+  "id": "01-good-morning",
+  "occasion_ar": "صباح الخير",
+  "occasion_en": "Good morning",
+  "scene": "perched on a sunny kitchen windowsill beside a glass of mint tea and a small potted basil plant",
+  "message_ar": "صباحك سكر وبهجة، وكل يوم جديد معاك أحلى.",
+  "message_en": "May your morning be sweet and full of joy.",
+  "seed": 4201,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is perched on a sunny kitchen windowsill beside a glass of mint tea and a small potted basil plant. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle morning light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "width": 1080,
+  "height": 1350,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 39.895,
+  "render_s": 0.9124,
+  "card_sha256": "da33239177dbd26e58463fe0c79f1a068ea8176a0d2dc91e6b58de1a72fed889",
+  "illustration_sha256": "60bfe28abee88f0503790eee66795fb08ee62f804fda0149687d2ee179e547a0",
+  "image_mean": [
+    209.9,
+    191.78,
+    122.79
+  ],
+  "image_stddev": [
+    44.04,
+    51.05,
+    72.25
+  ],
+  "file": "01-good-morning.png",
+  "bytes": 1115452,
+  "render_engine": "pillow-basic-layout",
+  "rerendered_locally": true
+}

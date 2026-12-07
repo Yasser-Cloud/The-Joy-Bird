@@ -1,0 +1,36 @@
+{
+  "id": "06-ramadan-kareem",
+  "occasion_ar": "رمضان كريم",
+  "occasion_en": "Ramadan Kareem",
+  "scene": "sitting near a glowing Ramadan lantern with a crescent moon and stars in a warm evening sky",
+  "message_ar": "رمضان كريم، وكل عام وأنت بخير.",
+  "message_en": "Ramadan Kareem. May your days be filled with light.",
+  "seed": 4206,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is sitting near a glowing Ramadan lantern with a crescent moon and stars in a warm evening sky. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle morning light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "width": 1080,
+  "height": 1350,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 28.6586,
+  "render_s": 1.487,
+  "card_sha256": "d4bce1e3bde8c7f4bb5e50564693193b44071a1fafd32ed41073934b361bf0d8",
+  "illustration_sha256": "f653c0bef7ecf658850752530a14c94342ff20666082bffe94c18e60c747901e",
+  "image_mean": [
+    200.84,
+    185.86,
+    109.69
+  ],
+  "image_stddev": [
+    41.1,
+    34.52,
+    34.6
+  ],
+  "file": "06-ramadan-kareem.png",
+  "bytes": 817950,
+  "render_engine": "pillow-basic-layout",
+  "rerendered_locally": true
+}

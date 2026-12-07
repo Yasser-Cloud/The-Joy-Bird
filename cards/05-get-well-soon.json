@@ -1,0 +1,36 @@
+{
+  "id": "05-get-well-soon",
+  "occasion_ar": "ألف سلامة",
+  "occasion_en": "Get well soon",
+  "scene": "nestled beside a soft knitted blanket and a warm cup of tea",
+  "message_ar": "ألف سلامة عليك، ربنا يشفيك ويرجعك لنا بالسلامة.",
+  "message_en": "Wishing you a speedy recovery and brighter days.",
+  "seed": 4205,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is nestled beside a soft knitted blanket and a warm cup of tea. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle morning light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "width": 1080,
+  "height": 1350,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 28.0158,
+  "render_s": 1.397,
+  "card_sha256": "3b3a4eb2c4ae868c302b8aa8a998dee45afa5514923d3a7d4b89adca06dfe7ef",
+  "illustration_sha256": "95f5480aa3a7bd50b481eba061b31d560adb1dfde9ed574e296907f367b33148",
+  "image_mean": [
+    225.39,
+    196.01,
+    151.65
+  ],
+  "image_stddev": [
+    44.53,
+    59.8,
+    75.39
+  ],
+  "file": "05-get-well-soon.png",
+  "bytes": 987994,
+  "render_engine": "pillow-basic-layout",
+  "rerendered_locally": true
+}

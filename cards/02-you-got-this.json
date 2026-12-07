@@ -1,0 +1,36 @@
+{
+  "id": "02-you-got-this",
+  "occasion_ar": "شد حيلك",
+  "occasion_en": "You've got this",
+  "scene": "standing on a small wooden step ladder, flapping its wings upward with determination",
+  "message_ar": "خطوة صغيرة كل يوم، وهتوصل لحلمك.",
+  "message_en": "One small step at a time, and you will get there.",
+  "seed": 4202,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is standing on a small wooden step ladder, flapping its wings upward with determination. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle morning light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "width": 1080,
+  "height": 1350,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 28.7013,
+  "render_s": 1.0151,
+  "card_sha256": "78ed12432e859201de8b6a6eda6a0d56a72956c14cbc3d280bf03a2e3a4bf32e",
+  "illustration_sha256": "ba1088fb3c42e51f8f10ca570a013bc26a04e397093c61a4e3d6547a56a2887f",
+  "image_mean": [
+    231.96,
+    211.69,
+    158.96
+  ],
+  "image_stddev": [
+    36.77,
+    42.08,
+    50.28
+  ],
+  "file": "02-you-got-this.png",
+  "bytes": 974788,
+  "render_engine": "pillow-basic-layout",
+  "rerendered_locally": true
+}

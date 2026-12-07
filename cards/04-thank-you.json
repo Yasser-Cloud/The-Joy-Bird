@@ -1,0 +1,36 @@
+{
+  "id": "04-thank-you",
+  "occasion_ar": "شكرًا",
+  "occasion_en": "Thank you",
+  "scene": "offering a single yellow rose with a gentle bow",
+  "message_ar": "شكرًا من القلب، وجودك بيفرق كتير.",
+  "message_en": "Thank you from the heart. You make a difference.",
+  "seed": 4204,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is offering a single yellow rose with a gentle bow. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle morning light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "width": 1080,
+  "height": 1350,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.5607,
+  "render_s": 1.1633,
+  "card_sha256": "4b7043a626ac580152620a6c059affd4b7f6863b2ccee3f336da8fd45c772326",
+  "illustration_sha256": "127900b32fa4b4ba7b4dd7921cda1b1818662ff883753209174d1f9e31a0f16e",
+  "image_mean": [
+    227.48,
+    201.8,
+    139.55
+  ],
+  "image_stddev": [
+    47.27,
+    47.1,
+    56.43
+  ],
+  "file": "04-thank-you.png",
+  "bytes": 946477,
+  "render_engine": "pillow-basic-layout",
+  "rerendered_locally": true
+}

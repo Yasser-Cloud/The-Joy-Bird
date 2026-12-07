@@ -1,0 +1,36 @@
+{
+  "id": "07-happy-eid",
+  "occasion_ar": "عيد سعيد",
+  "occasion_en": "Happy Eid",
+  "scene": "surrounded by festive Eid decorations, small flags, and warm golden lights",
+  "message_ar": "عيد سعيد، وكل سنة وأنت طيب.",
+  "message_en": "Happy Eid. Wishing you joy and blessings.",
+  "seed": 4207,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is surrounded by festive Eid decorations, small flags, and warm golden lights. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle morning light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "width": 1080,
+  "height": 1350,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 28.5759,
+  "render_s": 0.8892,
+  "card_sha256": "1a1c9de7a20b4a780171c5b3d039070071e77360225c40044d0ebc3aca923b56",
+  "illustration_sha256": "64a68790a5451e0c1265c0df328e080bba66d3e5004d785cf9cf85c0954105b4",
+  "image_mean": [
+    224.2,
+    204.78,
+    154.21
+  ],
+  "image_stddev": [
+    43.05,
+    50.04,
+    63.45
+  ],
+  "file": "07-happy-eid.png",
+  "bytes": 1066353,
+  "render_engine": "pillow-basic-layout",
+  "rerendered_locally": true
+}

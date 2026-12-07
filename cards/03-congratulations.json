@@ -1,0 +1,36 @@
+{
+  "id": "03-congratulations",
+  "occasion_ar": "مبروك",
+  "occasion_en": "Congratulations",
+  "scene": "holding a tiny envelope in its beak with small pastel balloons tied to its satchel",
+  "message_ar": "مبروك من قلبنا، تستاهل كل خير.",
+  "message_en": "Congratulations from the bottom of our hearts.",
+  "seed": 4203,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is holding a tiny envelope in its beak with small pastel balloons tied to its satchel. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle morning light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "width": 1080,
+  "height": 1350,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.5745,
+  "render_s": 1.129,
+  "card_sha256": "83a867b9e2f55d0dbb3cb70a487818bc582236dda6c7d264cb467b8956879adc",
+  "illustration_sha256": "a8972908fcc287e03f9777ee49173bc7ec8c79904b7b98df9a3d145e5d9199d2",
+  "image_mean": [
+    227.34,
+    211.78,
+    168.27
+  ],
+  "image_stddev": [
+    45.14,
+    47.9,
+    58.56
+  ],
+  "file": "03-congratulations.png",
+  "bytes": 962748,
+  "render_engine": "pillow-basic-layout",
+  "rerendered_locally": true
+}

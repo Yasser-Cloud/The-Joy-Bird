@@ -1,0 +1,36 @@
+{
+  "id": "09-just-because",
+  "occasion_ar": "لأنك تستحق",
+  "occasion_en": "Just because",
+  "scene": "holding a small envelope sealed with a tiny heart, looking at the viewer kindly",
+  "message_ar": "لأنك تستحق كل حاجة حلوة، من غير مناسبة.",
+  "message_en": "Just because you deserve something lovely.",
+  "seed": 4209,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is holding a small envelope sealed with a tiny heart, looking at the viewer kindly. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle morning light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "width": 1080,
+  "height": 1350,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 28.6391,
+  "render_s": 1.0231,
+  "card_sha256": "e7b8d7103b3599c49f204d21760f4985b93d9acc086b48db7a0255c38911cf01",
+  "illustration_sha256": "f075aeb575d3a7be7ed340435317e75f0b845fa2bfb79eb92cb2a8e6c62f6aa1",
+  "image_mean": [
+    225.75,
+    202.86,
+    143.76
+  ],
+  "image_stddev": [
+    44.85,
+    41.09,
+    51.04
+  ],
+  "file": "09-just-because.png",
+  "bytes": 989744,
+  "render_engine": "pillow-basic-layout",
+  "rerendered_locally": true
+}

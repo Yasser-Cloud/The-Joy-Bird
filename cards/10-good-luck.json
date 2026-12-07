@@ -1,0 +1,36 @@
+{
+  "id": "10-good-luck",
+  "occasion_ar": "بالتوفيق",
+  "occasion_en": "Good luck",
+  "scene": "flying above a tiny sleepy town at sunrise, carrying a small envelope",
+  "message_ar": "بالتوفيق في كل خطوة جاية، إحنا معاك.",
+  "message_en": "Good luck on every step ahead. We are with you.",
+  "seed": 4210,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is flying above a tiny sleepy town at sunrise, carrying a small envelope. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle morning light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "width": 1080,
+  "height": 1350,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 28.6611,
+  "render_s": 1.13,
+  "card_sha256": "33edf732dc390c24ba742190f8a7659155af7e2502fb1840bb9a367bbfb400ea",
+  "illustration_sha256": "4dcd2ceab76da7ac61192821a95fcd92543b10dfd8fc8e7e2ba9d85bf7b1c573",
+  "image_mean": [
+    212.65,
+    192.74,
+    131.33
+  ],
+  "image_stddev": [
+    52.01,
+    53.23,
+    63.53
+  ],
+  "file": "10-good-luck.png",
+  "bytes": 981038,
+  "render_engine": "pillow-basic-layout",
+  "rerendered_locally": true
+}
