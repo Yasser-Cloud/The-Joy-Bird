@@ -1,0 +1,39 @@
+{
+  "id": "08-promotion",
+  "collection": "02-milestones",
+  "collection_ar": "لحظات ومناسبات",
+  "collection_en": "Milestones & Occasions",
+  "occasion_ar": "مبروك الترقية",
+  "occasion_en": "Congrats on your promotion",
+  "scene": "perched on a small office chair beside a desk with a framed certificate and a tiny plant",
+  "message_ar": "مبروك الترقية، مجهودك وصل ومستحق.",
+  "message_en": "Congratulations on your promotion. Your hard work paid off.",
+  "seed": 5208,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is perched on a small office chair beside a desk with a framed certificate and a tiny plant. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.5495,
+  "render_s": 0.9925,
+  "card_sha256": "db33687fddf402d63e759878639cb588f88bebb426d69efe060f6d388e34744a",
+  "illustration_sha256": "906bcf6c911cbface475b208e27d1a9f07f70bbb6c2f2ae8c66bbcc3e6cb2ff1",
+  "image_mean": [
+    210.28,
+    189.14,
+    130.58
+  ],
+  "image_stddev": [
+    52.18,
+    59.88,
+    66.2
+  ],
+  "file": "08-promotion.png",
+  "illustration_file": "illustrations/08-promotion.png"
+}

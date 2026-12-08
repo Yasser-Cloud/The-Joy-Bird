@@ -1,0 +1,39 @@
+{
+  "id": "08-always-in-my-heart",
+  "collection": "03-friends-feelings",
+  "collection_ar": "صحاب ومشاعر",
+  "collection_en": "Friends & Feelings",
+  "occasion_ar": "دايماً في قلبي",
+  "occasion_en": "Always in my heart",
+  "scene": "holding a small heart-shaped letter close to its chest in soft golden light",
+  "message_ar": "دايماً في قلبي، مهما بعدت المسافات.",
+  "message_en": "Always in my heart, no matter the distance.",
+  "seed": 5308,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is holding a small heart-shaped letter close to its chest in soft golden light. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.6529,
+  "render_s": 0.9863,
+  "card_sha256": "6ff001c38a66fba59b934a21daa4a190d1397f980e83c32456d36ced886cf67b",
+  "illustration_sha256": "040c7ca54b3e37c6e7b84da3940768280f8fd13d1e3ea427d31f6167c852b1f3",
+  "image_mean": [
+    223.5,
+    203.47,
+    147.69
+  ],
+  "image_stddev": [
+    48.26,
+    52.84,
+    63.22
+  ],
+  "file": "08-always-in-my-heart.png",
+  "illustration_file": "illustrations/08-always-in-my-heart.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "04-winter",
+  "collection": "04-seasons-nature",
+  "collection_ar": "مواسم وطبيعة",
+  "collection_en": "Seasons & Nature",
+  "occasion_ar": "شتاء",
+  "occasion_en": "Winter",
+  "scene": "perched on a snowy branch with a tiny knitted scarf and a warm cup of tea",
+  "message_ar": "شتاء برّه ودفء جوه، خليك دافي.",
+  "message_en": "Cold outside, warm inside. Stay cozy.",
+  "seed": 5404,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is perched on a snowy branch with a tiny knitted scarf and a warm cup of tea. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.6459,
+  "render_s": 0.9764,
+  "card_sha256": "e149a359fbcc8087b8aefbf8970484082084775322c0b5683c5c2e721199f2f8",
+  "illustration_sha256": "d88e08cf567564812cd5b0fed972ecade3fefd52fdae480cda4c76551c5098f1",
+  "image_mean": [
+    218.31,
+    197.92,
+    153.09
+  ],
+  "image_stddev": [
+    50.25,
+    52.2,
+    64.29
+  ],
+  "file": "04-winter.png",
+  "illustration_file": "illustrations/04-winter.png"
+}

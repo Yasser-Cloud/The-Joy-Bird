@@ -1,0 +1,39 @@
+{
+  "id": "01-stay-strong",
+  "collection": "03-friends-feelings",
+  "collection_ar": "صحاب ومشاعر",
+  "collection_en": "Friends & Feelings",
+  "occasion_ar": "خليك قوي",
+  "occasion_en": "Stay strong",
+  "scene": "standing on a small rock at sunrise with its chest out and wings slightly open",
+  "message_ar": "خليك قوي، أنت أقوى من اللي بتحس بيه.",
+  "message_en": "Stay strong. You are stronger than you feel.",
+  "seed": 5301,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is standing on a small rock at sunrise with its chest out and wings slightly open. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.6304,
+  "render_s": 1.2102,
+  "card_sha256": "8e9ffcbd8b8b83ff26df16c6ca6a138503863dad998d18fc30687c13d8b727cd",
+  "illustration_sha256": "c2519ff4bf37b0e92c70da3066e48de3e5320946f7d5671631628992b3625fc5",
+  "image_mean": [
+    222.94,
+    188.11,
+    139.38
+  ],
+  "image_stddev": [
+    44.54,
+    64.6,
+    74.57
+  ],
+  "file": "01-stay-strong.png",
+  "illustration_file": "illustrations/01-stay-strong.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "03-dont-worry",
+  "collection": "03-friends-feelings",
+  "collection_ar": "صحاب ومشاعر",
+  "collection_en": "Friends & Feelings",
+  "occasion_ar": "متقلقش",
+  "occasion_en": "Don't worry",
+  "scene": "lounging in a small woven hammock between two olive branches with a cup of tea",
+  "message_ar": "متقلقش، كل حاجة هتبقى تمام.",
+  "message_en": "Don't worry. Everything will be okay.",
+  "seed": 5303,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is lounging in a small woven hammock between two olive branches with a cup of tea. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.6037,
+  "render_s": 0.9199,
+  "card_sha256": "26241d11e26be72851087e382ee0d17826dde1407605298e49cf771f086d6c0e",
+  "illustration_sha256": "a99f878b5027511de733ee966f9f78c9c4b2ea9e9d0e785e56242b0b56a6f515",
+  "image_mean": [
+    210.61,
+    188.57,
+    132.54
+  ],
+  "image_stddev": [
+    59.36,
+    57.13,
+    62.06
+  ],
+  "file": "03-dont-worry.png",
+  "illustration_file": "illustrations/03-dont-worry.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "03-engagement",
+  "collection": "02-milestones",
+  "collection_ar": "لحظات ومناسبات",
+  "collection_en": "Milestones & Occasions",
+  "occasion_ar": "ألف مبروك الخطوبة",
+  "occasion_en": "Congratulations on your engagement",
+  "scene": "holding a small bouquet of white roses beside two tiny golden rings on a velvet cushion",
+  "message_ar": "ألف مبروك الخطوبة، وربنا يتمم بخير.",
+  "message_en": "Congratulations on your engagement. Wishing you a beautiful journey.",
+  "seed": 5203,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is holding a small bouquet of white roses beside two tiny golden rings on a velvet cushion. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 28.3441,
+  "render_s": 0.9306,
+  "card_sha256": "3cacab0de0f2d941a6ba110b8feb9e50202982aba78b97c46765d10097813a62",
+  "illustration_sha256": "152bd8c8af753151a0fb31801da19e6611c2db462f38ef9b3bd006e42f7b97de",
+  "image_mean": [
+    221.0,
+    189.07,
+    135.88
+  ],
+  "image_stddev": [
+    41.89,
+    53.8,
+    61.88
+  ],
+  "file": "03-engagement.png",
+  "illustration_file": "illustrations/03-engagement.png"
+}

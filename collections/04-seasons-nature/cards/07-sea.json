@@ -1,0 +1,39 @@
+{
+  "id": "07-sea",
+  "collection": "04-seasons-nature",
+  "collection_ar": "مواسم وطبيعة",
+  "collection_en": "Seasons & Nature",
+  "occasion_ar": "بحر",
+  "occasion_en": "Sea",
+  "scene": "perched on a wooden pier beside a calm turquoise sea with a small sailboat in the distance",
+  "message_ar": "بحر واسع وقلب مرتاح، خد نفس عميق.",
+  "message_en": "A wide sea and a calm heart. Take a deep breath.",
+  "seed": 5407,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is perched on a wooden pier beside a calm turquoise sea with a small sailboat in the distance. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.5424,
+  "render_s": 1.0175,
+  "card_sha256": "5d58db3b8825ded429d637f5039f5cae5197fee62a4a7b4e907adf63f20294e7",
+  "illustration_sha256": "e532ab1794b7a19fac7c67b5b59e6d904689d1315c14123a8982baedb50842e6",
+  "image_mean": [
+    209.45,
+    206.05,
+    154.87
+  ],
+  "image_stddev": [
+    52.95,
+    49.62,
+    58.77
+  ],
+  "file": "07-sea.png",
+  "illustration_file": "illustrations/07-sea.png"
+}

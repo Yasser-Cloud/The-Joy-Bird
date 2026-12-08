@@ -32,9 +32,31 @@ Meet our little Joy Bird!
 
 Our bird delivers bilingual greeting cards in **Arabic and English**, making every message accessible to more people.
 
-## 💌 The Greeting Cards
+## 🗂️ The Collections
 
-The collection includes ten occasions and everyday moments:
+Four collections, forty cards, one little bird. Every collection has its own HTML gallery, contact sheet, and a JSON sidecar for each card.
+
+| # | Collection | What's inside | Cards | Gallery |
+|---|---|---|---|---|
+| 01 | **Everyday Joy** | Good morning, encouragement, congratulations, thank you, get well soon, Ramadan, Eid, new beginnings, just because, good luck | 10 | [Open](./gallery.html) |
+| 02 | **Milestones & Occasions** · لحظات ومناسبات | Birthday, new baby, engagement, wedding, graduation, new job, new home, promotion, miss you, I'm sorry | 10 | [Open](./collections/02-milestones/gallery.html) |
+| 03 | **Friends & Feelings** · صحاب ومشاعر | Stay strong, I'm with you, don't worry, happy for you, thank you, celebrate, take care, always in my heart, you make me smile, good night | 10 | [Open](./collections/03-friends-feelings/gallery.html) |
+| 04 | **Seasons & Nature** · مواسم وطبيعة | Spring, summer, autumn, winter, rain, sunshine, sea, mountain, sunset, stars | 10 | [Open](./collections/04-seasons-nature/gallery.html) |
+
+<p align="center">
+  <a href="./collections/02-milestones/gallery.html"><img src="./collections/02-milestones/contact_sheet.png" alt="Milestones & Occasions collection" width="49%"></a>
+  <a href="./collections/03-friends-feelings/gallery.html"><img src="./collections/03-friends-feelings/contact_sheet.png" alt="Friends & Feelings collection" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="./collections/04-seasons-nature/gallery.html"><img src="./collections/04-seasons-nature/contact_sheet.png" alt="Seasons & Nature collection" width="65%"></a>
+</p>
+
+- **[Browse all collections](./collections/README.md)**
+
+## 💌 Collection 01 — Everyday Joy
+
+The first collection includes ten occasions and everyday moments:
 
 | # | Occasion | Message |
 |---|---|---|
@@ -65,14 +87,26 @@ The goal is to create content that makes people smile, lifts their mood, inspire
 
 ## 🚀 Try It
 
-Explore the HTML experience:
+Explore the HTML experiences:
 
-- **[Open the HTML Demo](./gallery.html)**
+- **[Collection 01 — Everyday Joy](./gallery.html)**
+- **[Collection 02 — Milestones & Occasions](./collections/02-milestones/gallery.html)**
+- **[Collection 03 — Friends & Feelings](./collections/03-friends-feelings/gallery.html)**
+- **[Collection 04 — Seasons & Nature](./collections/04-seasons-nature/gallery.html)**
+- **[All collections](./collections/README.md)**
 - **[View the Project Repository](https://github.com/Yasser-Cloud/The-Joy-Bird)**
 
 <!-- If GitHub Pages is enabled, add your live demo URL here:
 [🌐 Live Demo](https://yasser-cloud.github.io/The-Joy-Bird/)
 -->
+
+## 🛠️ How It's Made
+
+The illustrations are generated with **Sana 1600M** on a **Kaggle Tesla T4** (free tier),
+then composed into 1080×1350 cards with Arabic and English typography. Every card has a
+fixed seed and a JSON sidecar with its prompt, timings, and SHA-256 hashes, so any card can
+be reproduced later. The per-collection READMEs include the exact model revision and run
+settings.
 
 ## 🛠️ Inspiration
 

@@ -1,0 +1,39 @@
+{
+  "id": "07-new-home",
+  "collection": "02-milestones",
+  "collection_ar": "لحظات ومناسبات",
+  "collection_en": "Milestones & Occasions",
+  "occasion_ar": "مبروك البيت الجديد",
+  "occasion_en": "Congrats on your new home",
+  "scene": "standing in front of a tiny warm house with a golden key and a small potted plant by the door",
+  "message_ar": "مبروك البيت الجديد، وربنا يملاه فرح وسعادة.",
+  "message_en": "Congratulations on your new home. May it be filled with joy.",
+  "seed": 5207,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is standing in front of a tiny warm house with a golden key and a small potted plant by the door. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.9131,
+  "render_s": 1.3252,
+  "card_sha256": "d3c771fd78a1accc43537c6e1904821ea04f3b70ffd0edc0cf702f0b724c0dd9",
+  "illustration_sha256": "e2e9aec3758ba832b51f0cfa336dd64b13d5bee8a1d2226b125e656bab24070b",
+  "image_mean": [
+    224.91,
+    200.85,
+    145.68
+  ],
+  "image_stddev": [
+    51.1,
+    53.37,
+    61.93
+  ],
+  "file": "07-new-home.png",
+  "illustration_file": "illustrations/07-new-home.png"
+}

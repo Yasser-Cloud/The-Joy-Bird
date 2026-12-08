@@ -1,0 +1,39 @@
+{
+  "id": "09-you-make-me-smile",
+  "collection": "03-friends-feelings",
+  "collection_ar": "صحاب ومشاعر",
+  "collection_en": "Friends & Feelings",
+  "occasion_ar": "أنت بترسم الضحكة",
+  "occasion_en": "You make me smile",
+  "scene": "perched on a branch beside a tiny sunflower, looking at the viewer with a cheerful tilt",
+  "message_ar": "أنت بترسم الضحكة على وشي، شكراً ليك.",
+  "message_en": "You make me smile. Thank you for that.",
+  "seed": 5309,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is perched on a branch beside a tiny sunflower, looking at the viewer with a cheerful tilt. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.5946,
+  "render_s": 1.0645,
+  "card_sha256": "ad5d8684d3194ee759536db060230057638047db128bec06bd7f9fefa87e239d",
+  "illustration_sha256": "1339bf0a807d09c5ea5c0ae6399e745185868ec6971eb999e82d93668c5f3ec9",
+  "image_mean": [
+    222.39,
+    202.92,
+    147.82
+  ],
+  "image_stddev": [
+    53.37,
+    56.0,
+    62.75
+  ],
+  "file": "09-you-make-me-smile.png",
+  "illustration_file": "illustrations/09-you-make-me-smile.png"
+}

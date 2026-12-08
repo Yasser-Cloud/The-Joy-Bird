@@ -1,0 +1,39 @@
+{
+  "id": "05-rain",
+  "collection": "04-seasons-nature",
+  "collection_ar": "مواسم وطبيعة",
+  "collection_en": "Seasons & Nature",
+  "occasion_ar": "مطر",
+  "occasion_en": "Rain",
+  "scene": "holding a small umbrella under gentle rain with puddles reflecting the sky",
+  "message_ar": "مطر بيغسل القلب، وبعد كل غيمة شمس.",
+  "message_en": "Rain washes the heart. After every cloud, the sun.",
+  "seed": 5405,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is holding a small umbrella under gentle rain with puddles reflecting the sky. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.6503,
+  "render_s": 0.8145,
+  "card_sha256": "2b2caf32947de650fda8cc6c7904e50292f0753ff7507b7c42c5732632f7706e",
+  "illustration_sha256": "6009b1489cf9a1fb15d0f5c38bcf3078654e00176f3c5cefc571c2b7b5959aa9",
+  "image_mean": [
+    229.49,
+    212.18,
+    166.75
+  ],
+  "image_stddev": [
+    41.01,
+    48.47,
+    67.53
+  ],
+  "file": "05-rain.png",
+  "illustration_file": "illustrations/05-rain.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "09-miss-you",
+  "collection": "02-milestones",
+  "collection_ar": "لحظات ومناسبات",
+  "collection_en": "Milestones & Occasions",
+  "occasion_ar": "وحشتني",
+  "occasion_en": "I miss you",
+  "scene": "holding a small handwritten letter and looking out of a rainy window at a soft sunset",
+  "message_ar": "وحشتني، ووجودك ناقصنا كتير.",
+  "message_en": "I miss you. Things are not the same without you.",
+  "seed": 5209,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is holding a small handwritten letter and looking out of a rainy window at a soft sunset. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.6491,
+  "render_s": 0.6922,
+  "card_sha256": "4f4a82c77ece026cbdeb10e3064b92a6fed99933f7c225e56f572eea95b0347a",
+  "illustration_sha256": "7ebe881b293534befaba0bfb3ee9f748e6b39729ffba7f1294f871b16b310dfc",
+  "image_mean": [
+    192.02,
+    177.62,
+    108.09
+  ],
+  "image_stddev": [
+    59.76,
+    51.89,
+    47.49
+  ],
+  "file": "09-miss-you.png",
+  "illustration_file": "illustrations/09-miss-you.png"
+}

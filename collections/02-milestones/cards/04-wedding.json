@@ -1,0 +1,39 @@
+{
+  "id": "04-wedding",
+  "collection": "02-milestones",
+  "collection_ar": "لحظات ومناسبات",
+  "collection_en": "Milestones & Occasions",
+  "occasion_ar": "مبروك الفرح",
+  "occasion_en": "Happy Wedding",
+  "scene": "perched on a small floral wedding arch with soft white and olive-green flowers",
+  "message_ar": "مبروك الفرح، وربنا يسعدكم دايماً.",
+  "message_en": "Congratulations on your wedding. Wishing you a lifetime of happiness.",
+  "seed": 5204,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is perched on a small floral wedding arch with soft white and olive-green flowers. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 28.3501,
+  "render_s": 0.9302,
+  "card_sha256": "8c9a37140ccef4a60ef27ae90dd0a0454e37160376a34c6c8b5cc5652133a627",
+  "illustration_sha256": "969ebac83e2581160ca05b5b0686c9f7b9aef8bad3084302e30c8d7bc3c7ca98",
+  "image_mean": [
+    218.54,
+    201.83,
+    161.06
+  ],
+  "image_stddev": [
+    43.53,
+    37.84,
+    47.71
+  ],
+  "file": "04-wedding.png",
+  "illustration_file": "illustrations/04-wedding.png"
+}

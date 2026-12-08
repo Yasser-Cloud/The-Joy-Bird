@@ -1,0 +1,39 @@
+{
+  "id": "02-new-baby",
+  "collection": "02-milestones",
+  "collection_ar": "لحظات ومناسبات",
+  "collection_en": "Milestones & Occasions",
+  "occasion_ar": "ألف مبروك البيبي",
+  "occasion_en": "Welcome, little one",
+  "scene": "perched beside a tiny wooden cradle with a soft cream blanket and a hanging star mobile",
+  "message_ar": "ألف مبروك البيبي، ربنا يحفظه ويبارك فيه.",
+  "message_en": "Congratulations on your new baby. Wishing your family blessings.",
+  "seed": 5202,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is perched beside a tiny wooden cradle with a soft cream blanket and a hanging star mobile. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 29.4155,
+  "render_s": 1.2317,
+  "card_sha256": "23545b97fc55dfa30fcdbb2c9ba21065d5ef6f2750775b8c229a17d0f5d93a9f",
+  "illustration_sha256": "87a6c2378ede78f8608715bf005eec481501effa69097bd2e8f8c34190c69676",
+  "image_mean": [
+    232.91,
+    215.47,
+    159.67
+  ],
+  "image_stddev": [
+    26.57,
+    32.05,
+    40.61
+  ],
+  "file": "02-new-baby.png",
+  "illustration_file": "illustrations/02-new-baby.png"
+}

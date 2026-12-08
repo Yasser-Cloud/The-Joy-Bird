@@ -1,0 +1,39 @@
+{
+  "id": "02-summer",
+  "collection": "04-seasons-nature",
+  "collection_ar": "مواسم وطبيعة",
+  "collection_en": "Seasons & Nature",
+  "occasion_ar": "صيف",
+  "occasion_en": "Summer",
+  "scene": "sitting on a sunny beach beside a small straw hat, a seashell, and a glass of lemonade",
+  "message_ar": "صيف دافي وضحكة حلوة، خليك مستمتع.",
+  "message_en": "Warm summer days and sweet smiles. Enjoy every moment.",
+  "seed": 5402,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is sitting on a sunny beach beside a small straw hat, a seashell, and a glass of lemonade. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.734,
+  "render_s": 0.7968,
+  "card_sha256": "ad7ccb1790e5d9619aecf5c8f8168bc74b8dc74f8b7762eb2ea91df3e48171fc",
+  "illustration_sha256": "4425112490eef5ddb1ad65e2ecbc976cfc41ff662b740f04a6f611f504dfe174",
+  "image_mean": [
+    206.34,
+    203.21,
+    145.42
+  ],
+  "image_stddev": [
+    46.45,
+    46.0,
+    66.11
+  ],
+  "file": "02-summer.png",
+  "illustration_file": "illustrations/02-summer.png"
+}

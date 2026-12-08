@@ -1,0 +1,39 @@
+{
+  "id": "10-good-night",
+  "collection": "03-friends-feelings",
+  "collection_ar": "صحاب ومشاعر",
+  "collection_en": "Friends & Feelings",
+  "occasion_ar": "تصبح على خير",
+  "occasion_en": "Good night",
+  "scene": "nestled on a soft branch under a crescent moon and a sky full of stars",
+  "message_ar": "تصبح على خير، وأحلامك تكون حلوة.",
+  "message_en": "Good night. May your dreams be sweet.",
+  "seed": 5310,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is nestled on a soft branch under a crescent moon and a sky full of stars. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.7277,
+  "render_s": 0.852,
+  "card_sha256": "cd17e34374e4a8d5983bf1f57974fcca917f442bd8322e8d594e6a4d3dabf9af",
+  "illustration_sha256": "3d76895cc14f61320404207d73c69032c55274f79edd0f68a09cb944a2b863e5",
+  "image_mean": [
+    207.33,
+    201.25,
+    144.74
+  ],
+  "image_stddev": [
+    36.11,
+    41.51,
+    46.42
+  ],
+  "file": "10-good-night.png",
+  "illustration_file": "illustrations/10-good-night.png"
+}

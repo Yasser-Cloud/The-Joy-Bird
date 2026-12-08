@@ -1,0 +1,39 @@
+{
+  "id": "02-with-you",
+  "collection": "03-friends-feelings",
+  "collection_ar": "صحاب ومشاعر",
+  "collection_en": "Friends & Feelings",
+  "occasion_ar": "أنا معاك",
+  "occasion_en": "I'm with you",
+  "scene": "holding a tiny umbrella over a smaller bird friend in gentle rain",
+  "message_ar": "أنا معاك، مش هسيبك لوحدك.",
+  "message_en": "I am with you. You are not alone.",
+  "seed": 5302,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is holding a tiny umbrella over a smaller bird friend in gentle rain. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.7479,
+  "render_s": 0.9374,
+  "card_sha256": "78564c981e248b5387cc6d04f0455d61bcf3655f147fc4316afae0a86b100dcc",
+  "illustration_sha256": "4c2701ce4824812b642fc82a9db9aa27be6f0d294e7aa144c4e7f5a986108c0f",
+  "image_mean": [
+    221.34,
+    205.28,
+    158.62
+  ],
+  "image_stddev": [
+    48.93,
+    53.27,
+    73.85
+  ],
+  "file": "02-with-you.png",
+  "illustration_file": "illustrations/02-with-you.png"
+}

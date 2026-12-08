@@ -1,0 +1,39 @@
+{
+  "id": "09-sunset",
+  "collection": "04-seasons-nature",
+  "collection_ar": "مواسم وطبيعة",
+  "collection_en": "Seasons & Nature",
+  "occasion_ar": "غروب",
+  "occasion_en": "Sunset",
+  "scene": "sitting on a branch silhouetted against a warm terracotta sunset with relaxed wings",
+  "message_ar": "غروب هادي، وقلبك يهدى معاه.",
+  "message_en": "A quiet sunset. Let your heart rest with it.",
+  "seed": 5409,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is sitting on a branch silhouetted against a warm terracotta sunset with relaxed wings. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.6724,
+  "render_s": 1.1287,
+  "card_sha256": "a2ca2935cf6c4e684dd5002e5c44e740225ee0e218cd098d3d05de73bbd532f2",
+  "illustration_sha256": "201eccde92a79dda310501453972a4ecd9a0223cc257d2cce0dbe7d54ae52cce",
+  "image_mean": [
+    217.4,
+    170.39,
+    116.39
+  ],
+  "image_stddev": [
+    64.3,
+    58.31,
+    56.16
+  ],
+  "file": "09-sunset.png",
+  "illustration_file": "illustrations/09-sunset.png"
+}

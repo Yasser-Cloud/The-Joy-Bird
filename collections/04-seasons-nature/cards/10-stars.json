@@ -1,0 +1,39 @@
+{
+  "id": "10-stars",
+  "collection": "04-seasons-nature",
+  "collection_ar": "مواسم وطبيعة",
+  "collection_en": "Seasons & Nature",
+  "occasion_ar": "نجوم",
+  "occasion_en": "Stars",
+  "scene": "perched on a branch under a deep blue sky full of stars with a tiny telescope nearby",
+  "message_ar": "نجوم فوقنا، وأحلام جواك تستاهل.",
+  "message_en": "Stars above, dreams within. They are worth it.",
+  "seed": 5410,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is perched on a branch under a deep blue sky full of stars with a tiny telescope nearby. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.6333,
+  "render_s": 0.71,
+  "card_sha256": "634076eb1f12db9401ccfccd50f92d3cf29f14f61ad3cfab92f4468243ef0571",
+  "illustration_sha256": "db3cc572195775eff61b444c009d81fedadbfdb4d763f04e7801b6cbf9ed4669",
+  "image_mean": [
+    132.42,
+    156.36,
+    116.35
+  ],
+  "image_stddev": [
+    89.21,
+    59.92,
+    44.11
+  ],
+  "file": "10-stars.png",
+  "illustration_file": "illustrations/10-stars.png"
+}

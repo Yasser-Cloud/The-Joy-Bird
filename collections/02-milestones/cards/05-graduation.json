@@ -1,0 +1,39 @@
+{
+  "id": "05-graduation",
+  "collection": "02-milestones",
+  "collection_ar": "لحظات ومناسبات",
+  "collection_en": "Milestones & Occasions",
+  "occasion_ar": "مبروك التخرج",
+  "occasion_en": "Happy Graduation",
+  "scene": "wearing a tiny graduation cap and standing on a small stack of books with a rolled diploma",
+  "message_ar": "مبروك التخرج، وتستاهل كل حاجة حلوة.",
+  "message_en": "Congratulations on your graduation. You earned it.",
+  "seed": 5205,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is wearing a tiny graduation cap and standing on a small stack of books with a rolled diploma. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.6681,
+  "render_s": 1.0446,
+  "card_sha256": "a474d2e36d6d5bb6c662578990ebe701ac6b1db40717bebf85fc6310eba8bd98",
+  "illustration_sha256": "e4fe5af06d4adf1bdc734fe68be8defaafd4e29df0d7c625d9c2519a020a0041",
+  "image_mean": [
+    219.76,
+    196.17,
+    139.49
+  ],
+  "image_stddev": [
+    50.45,
+    54.61,
+    58.7
+  ],
+  "file": "05-graduation.png",
+  "illustration_file": "illustrations/05-graduation.png"
+}

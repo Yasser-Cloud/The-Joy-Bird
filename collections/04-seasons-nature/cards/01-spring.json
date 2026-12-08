@@ -1,0 +1,39 @@
+{
+  "id": "01-spring",
+  "collection": "04-seasons-nature",
+  "collection_ar": "مواسم وطبيعة",
+  "collection_en": "Seasons & Nature",
+  "occasion_ar": "ربيع",
+  "occasion_en": "Spring",
+  "scene": "perched on a blossoming branch with pink blossoms and soft green leaves, petals in the air",
+  "message_ar": "ربيع وقلبك يفرح، دنيا بتتفتح من جديد.",
+  "message_en": "Spring is here. May your heart bloom with it.",
+  "seed": 5401,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is perched on a blossoming branch with pink blossoms and soft green leaves, petals in the air. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.7098,
+  "render_s": 0.9104,
+  "card_sha256": "802f160526a3c2fa8ec2ca1ec86d91f10d4fe3f6b2c118104bbdfb6ab6dfc541",
+  "illustration_sha256": "0eeeb809be0b9c0dab371e1ecafad9ce264b025c4d87090869ac981249b68f4b",
+  "image_mean": [
+    222.3,
+    203.69,
+    162.26
+  ],
+  "image_stddev": [
+    49.1,
+    51.49,
+    58.03
+  ],
+  "file": "01-spring.png",
+  "illustration_file": "illustrations/01-spring.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "08-mountain",
+  "collection": "04-seasons-nature",
+  "collection_ar": "مواسم وطبيعة",
+  "collection_en": "Seasons & Nature",
+  "occasion_ar": "جبل",
+  "occasion_en": "Mountain",
+  "scene": "standing on a rocky mountain ledge with a vast green valley and soft clouds below",
+  "message_ar": "جبل عالي وخطوة واثقة، أنت تقدر.",
+  "message_en": "A high mountain and a steady step. You can do it.",
+  "seed": 5408,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is standing on a rocky mountain ledge with a vast green valley and soft clouds below. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.5837,
+  "render_s": 1.0315,
+  "card_sha256": "30ef5a06a81b2cd927a315736c703edd1ae1b974c69d1b6d3d6752bdd6004640",
+  "illustration_sha256": "d924fd0a5e780018ad8d59f4d9c98337ed928c3b5a560213a8b9c1aa0b18ed52",
+  "image_mean": [
+    202.6,
+    192.16,
+    135.74
+  ],
+  "image_stddev": [
+    58.22,
+    57.26,
+    67.35
+  ],
+  "file": "08-mountain.png",
+  "illustration_file": "illustrations/08-mountain.png"
+}

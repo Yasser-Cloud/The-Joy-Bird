@@ -1,0 +1,39 @@
+{
+  "id": "01-birthday",
+  "collection": "02-milestones",
+  "collection_ar": "لحظات ومناسبات",
+  "collection_en": "Milestones & Occasions",
+  "occasion_ar": "كل سنة وأنت طيب",
+  "occasion_en": "Happy Birthday",
+  "scene": "wearing a tiny party hat beside a small frosted cake with one candle and pastel confetti",
+  "message_ar": "كل سنة وأنت طيب، ويا رب تكون سنة مليانة فرح.",
+  "message_en": "Happy birthday. May your year be full of joy.",
+  "seed": 5201,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is wearing a tiny party hat beside a small frosted cake with one candle and pastel confetti. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 39.4467,
+  "render_s": 1.2465,
+  "card_sha256": "c873327167d078c1c78e5f91df16c1d763d8b9beed9cb31bc52fcfd8a5e3490c",
+  "illustration_sha256": "7b30d6c431930787adb15a0b7e23285787f3efd3d1d741cc604c35aba9b9eb98",
+  "image_mean": [
+    229.66,
+    214.91,
+    170.91
+  ],
+  "image_stddev": [
+    42.28,
+    44.09,
+    54.02
+  ],
+  "file": "01-birthday.png",
+  "illustration_file": "illustrations/01-birthday.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "06-sunshine",
+  "collection": "04-seasons-nature",
+  "collection_ar": "مواسم وطبيعة",
+  "collection_en": "Seasons & Nature",
+  "occasion_ar": "شمس",
+  "occasion_en": "Sunshine",
+  "scene": "flying toward a bright sun over a field of sunflowers in warm golden light",
+  "message_ar": "شمس النهاردة ليك، خليها تضوي يومك.",
+  "message_en": "Today's sunshine is yours. Let it brighten your day.",
+  "seed": 5406,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is flying toward a bright sun over a field of sunflowers in warm golden light. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.6645,
+  "render_s": 0.8128,
+  "card_sha256": "3c64479a363cbbaba3f9031e4f7204649d86de690036279470a016c8e254cd2a",
+  "illustration_sha256": "95b364ea584a9a430cade1a576e16d478ed2acf6851d17ffc4a4784d5efea1b2",
+  "image_mean": [
+    224.66,
+    199.13,
+    122.43
+  ],
+  "image_stddev": [
+    49.33,
+    59.15,
+    69.73
+  ],
+  "file": "06-sunshine.png",
+  "illustration_file": "illustrations/06-sunshine.png"
+}

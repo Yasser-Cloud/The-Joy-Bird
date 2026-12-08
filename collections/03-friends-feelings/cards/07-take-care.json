@@ -1,0 +1,39 @@
+{
+  "id": "07-take-care",
+  "collection": "03-friends-feelings",
+  "collection_ar": "صحاب ومشاعر",
+  "collection_en": "Friends & Feelings",
+  "occasion_ar": "خد بالك من نفسك",
+  "occasion_en": "Take care",
+  "scene": "wearing a tiny knitted scarf beside a warm cup of tea and a soft blanket",
+  "message_ar": "خد بالك من نفسك، صحتك أهم حاجة.",
+  "message_en": "Take care of yourself. Your health matters most.",
+  "seed": 5307,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is wearing a tiny knitted scarf beside a warm cup of tea and a soft blanket. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.5764,
+  "render_s": 0.8613,
+  "card_sha256": "40591b809d6c1ef04e54fa1cc9a5ca6a024bbf60a26ddf0de25ebd6952440969",
+  "illustration_sha256": "5630d9ab59d0e4862f04fff975377eaf960442f79fa454aea9af0f671d9d3ecf",
+  "image_mean": [
+    230.3,
+    202.81,
+    158.8
+  ],
+  "image_stddev": [
+    36.37,
+    47.84,
+    55.12
+  ],
+  "file": "07-take-care.png",
+  "illustration_file": "illustrations/07-take-care.png"
+}

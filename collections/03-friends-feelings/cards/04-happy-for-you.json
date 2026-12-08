@@ -1,0 +1,39 @@
+{
+  "id": "04-happy-for-you",
+  "collection": "03-friends-feelings",
+  "collection_ar": "صحاب ومشاعر",
+  "collection_en": "Friends & Feelings",
+  "occasion_ar": "فرحان ليك",
+  "occasion_en": "Happy for you",
+  "scene": "flying through soft pastel confetti with a tiny gift box in its beak",
+  "message_ar": "فرحان ليك من قلبي، تستاهل كل خير.",
+  "message_en": "I am so happy for you. You deserve every good thing.",
+  "seed": 5304,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is flying through soft pastel confetti with a tiny gift box in its beak. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.5712,
+  "render_s": 1.007,
+  "card_sha256": "643991c1cf474a97138e906542891927a2e2e2ec50668846e76279396f8483ff",
+  "illustration_sha256": "4ede13fc24a508efeb977a8ea4f75ba609d82aec0fb84a497ad7a15ba209099c",
+  "image_mean": [
+    234.28,
+    217.09,
+    173.03
+  ],
+  "image_stddev": [
+    30.19,
+    36.16,
+    49.22
+  ],
+  "file": "04-happy-for-you.png",
+  "illustration_file": "illustrations/04-happy-for-you.png"
+}

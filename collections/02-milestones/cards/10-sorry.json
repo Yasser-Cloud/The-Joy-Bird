@@ -1,0 +1,39 @@
+{
+  "id": "10-sorry",
+  "collection": "02-milestones",
+  "collection_ar": "لحظات ومناسبات",
+  "collection_en": "Milestones & Occasions",
+  "occasion_ar": "أنا آسف",
+  "occasion_en": "I'm sorry",
+  "scene": "offering a single small daisy with a gentle, apologetic look and its head slightly lowered",
+  "message_ar": "أنا آسف من قلبي، ويا رب تسامحني.",
+  "message_en": "I am truly sorry. I hope you can forgive me.",
+  "seed": 5210,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is offering a single small daisy with a gentle, apologetic look and its head slightly lowered. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.6163,
+  "render_s": 1.3869,
+  "card_sha256": "ab0870532e7cfbe6a0cef0028e0d68d002b8b07772f8be750f93986df812534f",
+  "illustration_sha256": "93428d25654ed4b845ef8381b1ecd1a66974354a9b8e814cc4662d8dd42bf5a8",
+  "image_mean": [
+    213.07,
+    198.82,
+    128.15
+  ],
+  "image_stddev": [
+    37.49,
+    44.9,
+    48.34
+  ],
+  "file": "10-sorry.png",
+  "illustration_file": "illustrations/10-sorry.png"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "06-new-job",
+  "collection": "02-milestones",
+  "collection_ar": "لحظات ومناسبات",
+  "collection_en": "Milestones & Occasions",
+  "occasion_ar": "بالتوفيق في شغلك الجديد",
+  "occasion_en": "Good luck at your new job",
+  "scene": "sitting on a tidy desk beside a small laptop, a cup of coffee, and a tiny potted plant",
+  "message_ar": "بالتوفيق في شغلك الجديد، وإحنا واثقين فيك.",
+  "message_en": "Good luck at your new job. We believe in you.",
+  "seed": 5206,
+  "prompt": "A cozy children's book illustration of a small olive-green bulbul songbird with a cream-colored chest, a tiny coral beak, and a small brown leather satchel. The bird is sitting on a tidy desk beside a small laptop, a cup of coffee, and a tiny potted plant. Soft gouache texture, warm cream background, olive green and terracotta palette, gentle light, simple composition with generous negative space, no text, no letters, no watermark.",
+  "negative_prompt": "text, letters, words, Arabic calligraphy, English letters, watermark, logo, signature, frame, border, blurry, low quality, deformed beak, extra legs, human hands, photorealistic",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "variant": "fp16",
+  "card_width": 1080,
+  "card_height": 1350,
+  "illustration_width": 768,
+  "illustration_height": 768,
+  "num_inference_steps": 20,
+  "guidance_scale": 4.5,
+  "generation_s": 27.5038,
+  "render_s": 0.8815,
+  "card_sha256": "658df9349812b9cd02f19e271c492b314eb026bbddefe958cc81902285164ff6",
+  "illustration_sha256": "eebf29d06543971f996975fcaa082cc5e3fb59a60cf619e881f5e3c7955852d9",
+  "image_mean": [
+    216.67,
+    187.17,
+    134.61
+  ],
+  "image_stddev": [
+    49.84,
+    56.94,
+    62.68
+  ],
+  "file": "06-new-job.png",
+  "illustration_file": "illustrations/06-new-job.png"
+}
